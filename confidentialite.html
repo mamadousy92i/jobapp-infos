@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>jobapp — règles de confidentialité</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p><a href="index.html">← jobapp</a></p>
+  <h1>Règles de confidentialité</h1>
+  <p class="lead">Dernière mise à jour : 8 décembre 2026.</p>
+
+  <h2>Le principe</h2>
+  <p>jobapp est une application personnelle, utilisée par une seule personne sur son propre ordinateur. Les données qu’elle manipule restent sur cet ordinateur.</p>
+
+  <h2>Accès au compte Google</h2>
+  <p>Avec l’accord explicite de l’utilisateur, jobapp demande deux autorisations Gmail, séparées :</p>
+  <ul>
+    <li><strong>Lecture</strong> (<code>gmail.readonly</code>) : pour lire uniquement les e-mails d’alertes d’offres d’emploi, rangés sous un libellé dédié. Les autres e-mails ne sont ni analysés ni conservés. L’adresse du compte est aussi lue, pour savoir à qui envoyer le résumé.</li>
+    <li><strong>Envoi</strong> (<code>gmail.send</code>) : pour envoyer un résumé quotidien des nouvelles offres, uniquement à l’adresse de l’utilisateur lui-même. Aucun e-mail n’est envoyé à un tiers.</li>
+  </ul>
+  <p>jobapp ne modifie, ne supprime et ne déplace aucun e-mail.</p>
+
+  <h2>Ce qui est conservé</h2>
+  <p>Seules les informations des offres d’emploi (titre, entreprise, lieu, lien, description) sont enregistrées, dans une base de données locale sur l’ordinateur de l’utilisateur. Les jetons d’accès Google sont stockés localement, hors de tout dépôt de code.</p>
+
+  <h2>Partage</h2>
+  <p>Une seule transmission a lieu : pour préparer un brouillon de lettre de candidature à une offre précise, le texte de cette offre (titre, entreprise, lieu, description) est envoyé au service de rédaction Groq. Cela se fait quand l’utilisateur prépare une candidature, ou lors de la préparation automatique de quelques dossiers chaque nuit. Aucune autre information issue des e-mails n’est transmise : ni expéditeur, ni adresse, ni autre message.</p>
+  <p>Aucune donnée issue de Gmail n’est vendue, partagée à d’autres fins ni utilisée à des fins publicitaires. Aucune donnée issue de Gmail n’est utilisée pour entraîner un modèle d’intelligence artificielle.</p>
+  <p>L’utilisation des informations reçues des API Google respecte les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles relatives aux données utilisateur des services API Google</a>, y compris les exigences d’utilisation limitée.</p>
+
+  <h2>Retirer l’accès</h2>
+  <p>L’accès peut être retiré à tout moment depuis la page <a href="https://myaccount.google.com/permissions">Applications tierces ayant accès à votre compte</a> de Google. Il suffit ensuite de supprimer les fichiers de jetons locaux.</p>
+
+  <h2>Contact</h2>
+  <p>Pour toute question, utiliser l’adresse d’assistance affichée sur l’écran d’autorisation Google de l’application.</p>
+</main>
+</body>
+</html>
